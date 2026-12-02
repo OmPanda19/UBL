@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.86pt" height="187.156pt" viewBox="0 0 453.86 187.156" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T14:31:52.761833</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 187.156 
+L 453.86 187.156 
+L 453.86 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.9 155.276 
+L 446.66 155.276 
+L 446.66 22.22 
+L 44.9 22.22 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 63.161818 155.276 
+L 95.355905 155.276 
+L 95.355905 130.303667 
+L 63.161818 130.303667 
+z
+" clip-path="url(#pfa2fe1a310)" style="fill: #4f7cb8"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 118.668864 130.303667 
+L 150.862951 130.303667 
+L 150.862951 122.314588 
+L 118.668864 122.314588 
+z
+" clip-path="url(#pfa2fe1a310)" style="fill: #4f7cb8"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 174.17591 122.314588 
+L 206.369997 122.314588 
+L 206.369997 112.758268 
+L 174.17591 112.758268 
+z
+" clip-path="url(#pfa2fe1a310)" style="fill: #4f7cb8"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 229.682957 155.276 
+L 261.877043 155.276 
+L 261.877043 112.758268 
+L 229.682957 112.758268 
+z
+" clip-path="url(#pfa2fe1a310)" style="fill: #0b2545"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 285.190003 112.758268 
+L 317.38409 112.758268 
+L 317.38409 108.395229 
+L 285.190003 108.395229 
+z
+" clip-path="url(#pfa2fe1a310)" style="fill: #4f7cb8"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 340.697049 109.061492 
+L 372.891136 109.061492 
+L 372.891136 108.395229 
+L 340.697049 108.395229 
+z
+" clip-path="url(#pfa2fe1a310)" style="fill: #9e2a2b"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 396.204095 155.276 
+L 428.398182 155.276 
+L 428.398182 109.061492 
+L 396.204095 109.061492 
+z
+" clip-path="url(#pfa2fe1a310)" style="fill: #0b2545"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mddf307435d" d="M 0 0 
+L 0 3.5 
+" style="stroke: #404040; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#mddf307435d" x="79.258862" y="155.276" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #404040" x="79.258862" y="167.58" transform="rotate(-0 79.258862 167.58)">DCF x 70%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mddf307435d" x="134.765908" y="155.276" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #404040" x="134.765908" y="167.58" transform="rotate(-0 134.765908 167.58)">P/E x 15%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mddf307435d" x="190.272954" y="155.276" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #404040" x="190.272954" y="167.58" transform="rotate(-0 190.272954 167.58)">EV/EBITDA x 15%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mddf307435d" x="245.78" y="155.276" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; fill: #404040" transform="translate(228.252469 168.6)">Blended FV</text>
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; fill: #404040" transform="translate(229.126375 177.44)">30-Sep-24</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mddf307435d" x="301.287046" y="155.276" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; fill: #404040" transform="translate(283.229859 168.6)">12m cost of</text>
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; fill: #404040" transform="translate(291.77714 177.44)">equity</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mddf307435d" x="356.794092" y="155.276" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; fill: #404040" transform="translate(339.18528 168.6)">Less FY25E</text>
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; fill: #404040" transform="translate(350.47753 177.44)">DPS</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mddf307435d" x="412.301138" y="155.276" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; fill: #404040" transform="translate(392.129576 168.6)">12-month PT</text>
+      <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; fill: #404040" transform="translate(393.353045 177.44)">(unrounded)</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8">
+      <defs>
+       <path id="m9a83ca51eb" d="M 0 0 
+L -3.5 0 
+" style="stroke: #404040; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#m9a83ca51eb" x="44.9" y="155.276" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #404040" x="37.9" y="158.396" transform="rotate(-0 37.9 158.396)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m9a83ca51eb" x="44.9" y="128.6648" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #404040" x="37.9" y="131.7848" transform="rotate(-0 37.9 131.7848)">500</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m9a83ca51eb" x="44.9" y="102.0536" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #404040" x="37.9" y="105.1736" transform="rotate(-0 37.9 105.1736)">1000</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m9a83ca51eb" x="44.9" y="75.4424" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #404040" x="37.9" y="78.5624" transform="rotate(-0 37.9 78.5624)">1500</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m9a83ca51eb" x="44.9" y="48.8312" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #404040" x="37.9" y="51.9512" transform="rotate(-0 37.9 51.9512)">2000</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m9a83ca51eb" x="44.9" y="22.22" style="fill: #404040; stroke: #404040; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #404040" x="37.9" y="25.34" transform="rotate(-0 37.9 25.34)">2500</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 7.5px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #595959" x="13.05" y="88.748" transform="rotate(-90 13.05 88.748)">₹ per share</text>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 44.9 39.49333 
+L 446.66 39.49333 
+" clip-path="url(#pfa2fe1a310)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #9e2a2b; stroke-width: 0.8"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 44.9 155.276 
+L 44.9 22.22 
+" style="fill: none; stroke: #7f7f7f; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 44.9 155.276 
+L 446.66 155.276 
+" style="fill: none; stroke: #7f7f7f; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans'; text-anchor: middle" x="79.258862" y="128.706995" transform="rotate(-0 79.258862 128.706995)">469</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans'; text-anchor: middle" x="134.765908" y="120.717916" transform="rotate(-0 134.765908 120.717916)">150</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans'; text-anchor: middle" x="190.272954" y="111.161596" transform="rotate(-0 190.272954 111.161596)">180</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans'; text-anchor: middle" x="245.78" y="111.161596" transform="rotate(-0 245.78 111.161596)">799</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans'; text-anchor: middle" x="301.287046" y="106.798557" transform="rotate(-0 301.287046 106.798557)">82</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans'; text-anchor: middle" x="356.794092" y="106.798557" transform="rotate(-0 356.794092 106.798557)">(13)</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans'; text-anchor: middle" x="412.301138" y="107.46482" transform="rotate(-0 412.301138 107.46482)">868</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.8px; font-family: 'IBM Plex Sans'; text-anchor: end; fill: #9e2a2b" x="434.503957" y="37.364434" transform="rotate(-0 434.503957 37.364434)">Share price ₹2,175</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: start" x="44.9" y="14.22" transform="rotate(-0 44.9 14.22)">Price target bridge: blended fair value ₹799, 12-month PT ₹870 (rounded)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfa2fe1a310">
+   <rect x="44.9" y="22.22" width="401.76" height="133.056"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="416.16pt" height="158.83728pt" viewBox="0 0 416.16 158.83728" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T14:31:50.030255</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 158.83728 
+L 416.16 158.83728 
+L 416.16 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 14.43168 90.13584 
+L 65.05344 90.13584 
+Q 69.07104 90.13584 69.07104 85.33104 
+L 69.07104 35.36112 
+Q 69.07104 30.55632 65.05344 30.55632 
+L 14.43168 30.55632 
+Q 10.41408 30.55632 10.41408 35.36112 
+L 10.41408 85.33104 
+Q 10.41408 90.13584 14.43168 90.13584 
+z
+" clip-path="url(#pb21c20c7cb)" style="fill: #e6ebf2"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 80.72208 90.13584 
+L 131.34384 90.13584 
+Q 135.36144 90.13584 135.36144 85.33104 
+L 135.36144 35.36112 
+Q 135.36144 30.55632 131.34384 30.55632 
+L 80.72208 30.55632 
+Q 76.70448 30.55632 76.70448 35.36112 
+L 76.70448 85.33104 
+Q 76.70448 90.13584 80.72208 90.13584 
+z
+" clip-path="url(#pb21c20c7cb)" style="fill: #e6ebf2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 147.01248 90.13584 
+L 197.63424 90.13584 
+Q 201.65184 90.13584 201.65184 85.33104 
+L 201.65184 35.36112 
+Q 201.65184 30.55632 197.63424 30.55632 
+L 147.01248 30.55632 
+Q 142.99488 30.55632 142.99488 35.36112 
+L 142.99488 85.33104 
+Q 142.99488 90.13584 147.01248 90.13584 
+z
+" clip-path="url(#pb21c20c7cb)" style="fill: #0b2545"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 213.30288 90.13584 
+L 263.92464 90.13584 
+Q 267.94224 90.13584 267.94224 85.33104 
+L 267.94224 35.36112 
+Q 267.94224 30.55632 263.92464 30.55632 
+L 213.30288 30.55632 
+Q 209.28528 30.55632 209.28528 35.36112 
+L 209.28528 85.33104 
+Q 209.28528 90.13584 213.30288 90.13584 
+z
+" clip-path="url(#pb21c20c7cb)" style="fill: #dce6f2; stroke: #1f4e8c; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 279.59328 90.13584 
+L 330.21504 90.13584 
+Q 334.23264 90.13584 334.23264 85.33104 
+L 334.23264 35.36112 
+Q 334.23264 30.55632 330.21504 30.55632 
+L 279.59328 30.55632 
+Q 275.57568 30.55632 275.57568 35.36112 
+L 275.57568 85.33104 
+Q 275.57568 90.13584 279.59328 90.13584 
+z
+" clip-path="url(#pb21c20c7cb)" style="fill: #dce6f2; stroke: #1f4e8c; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 345.88368 90.13584 
+L 396.50544 90.13584 
+Q 400.52304 90.13584 400.52304 85.33104 
+L 400.52304 35.36112 
+Q 400.52304 30.55632 396.50544 30.55632 
+L 345.88368 30.55632 
+Q 341.86608 30.55632 341.86608 35.36112 
+L 341.86608 85.33104 
+Q 341.86608 90.13584 345.88368 90.13584 
+z
+" clip-path="url(#pb21c20c7cb)" style="fill: #e6ebf2"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="39.74256" y="50.40608" transform="rotate(-0 39.74256 50.40608)">Farmers</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="39.74256" y="76.52448" transform="rotate(-0 39.74256 76.52448)">Barley, rice</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 71.474342 60.34608 
+Q 73.290684 60.34608 74.100795 60.34608 
+" style="fill: none; stroke: #a6a6a6; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 70.900795 58.74608 
+L 74.100795 60.34608 
+L 70.900795 61.94608 
+z
+" style="fill: #a6a6a6; stroke: #a6a6a6; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; fill: #0b2545" transform="translate(76.161819 45.59608)">Maltsters / glass,</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; fill: #0b2545" transform="translate(82.748976 55.21608)">can suppliers</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="106.03296" y="76.52448" transform="rotate(-0 106.03296 76.52448)">Inputs ~57% of NS</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 137.764742 60.34608 
+Q 139.581084 60.34608 140.391195 60.34608 
+" style="fill: none; stroke: #a6a6a6; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 137.191195 58.74608 
+L 140.391195 60.34608 
+L 137.191195 61.94608 
+z
+" style="fill: #a6a6a6; stroke: #a6a6a6; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="172.32336" y="50.40608" transform="rotate(-0 172.32336 50.40608)">Brewers</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Sans'; fill: #ffffff" transform="translate(150.979649 72.42948)">UBL, AB InBev,</text>
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Sans'; fill: #ffffff" transform="translate(149.501118 80.61948)">Carlsberg ~85%</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 204.055142 60.34608 
+Q 205.871484 60.34608 206.681595 60.34608 
+" style="fill: none; stroke: #a6a6a6; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 203.481595 58.74608 
+L 206.681595 60.34608 
+L 203.481595 61.94608 
+z
+" style="fill: #a6a6a6; stroke: #a6a6a6; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="238.61376" y="50.40608" transform="rotate(-0 238.61376 50.40608)">Wholesale</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Sans'; fill: #0b2545" transform="translate(210.418799 72.42948)">State corporation or</text>
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Sans'; fill: #0b2545" transform="translate(211.246658 80.61948)">licensed distributor</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 270.345542 60.34608 
+Q 272.161884 60.34608 272.971995 60.34608 
+" style="fill: none; stroke: #a6a6a6; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 269.771995 58.74608 
+L 272.971995 60.34608 
+L 269.771995 61.94608 
+z
+" style="fill: #a6a6a6; stroke: #a6a6a6; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="304.90416" y="50.40608" transform="rotate(-0 304.90416 50.40608)">Retail</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Sans'; fill: #0b2545" transform="translate(280.894762 72.42948)">Licensed outlets,</text>
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Sans'; fill: #0b2545" transform="translate(292.606363 80.61948)">on-trade</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 336.635942 60.34608 
+Q 338.452284 60.34608 339.262395 60.34608 
+" style="fill: none; stroke: #a6a6a6; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 336.062395 58.74608 
+L 339.262395 60.34608 
+L 336.062395 61.94608 
+z
+" style="fill: #a6a6a6; stroke: #a6a6a6; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="371.19456" y="50.40608" transform="rotate(-0 371.19456 50.40608)">Consumer</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.3px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="371.19456" y="76.52448" transform="rotate(-0 371.19456 76.52448)">~2-3 litres/capita</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 143.7984 118.936831 
+Q 143.7984 106.017656 143.7984 93.098482 
+" style="fill: none; stroke: #9e2a2b; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #9e2a2b" x="143.7984" y="127.61328" transform="rotate(-0 143.7984 127.61328)">Excise duty + AED (e.g. Karnataka 175%-&gt;195%)</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 210.0888 110.233833 
+Q 210.0888 101.667488 210.0888 93.101143 
+" style="fill: none; stroke: #9e2a2b; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6px; font-family: 'IBM Plex Sans'; fill: #9e2a2b" transform="translate(170.950988 119.81328)">Label registration, inter-state</text>
+    <text style="font-size: 6px; font-family: 'IBM Plex Sans'; fill: #9e2a2b" transform="translate(175.454269 127.61328)">permits, production shifts</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 276.3792 118.936831 
+Q 276.3792 106.017656 276.3792 93.098482 
+" style="fill: none; stroke: #9e2a2b; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #9e2a2b" x="276.3792" y="127.61328" transform="rotate(-0 276.3792 127.61328)">Retail price fixation / margins</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 342.6696 118.936831 
+Q 342.6696 106.017656 342.6696 93.098482 
+" style="fill: none; stroke: #9e2a2b; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #9e2a2b" x="342.6696" y="127.61328" transform="rotate(-0 342.6696 127.61328)">Outlet licences, dry days</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #0b2545" x="11.2176" y="14.22" transform="rotate(-0 11.2176 14.22)">Industry value chain: the state sets tax, price and route to market downstream of the brewer</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #595959" x="11.2176" y="147.79344" transform="rotate(-0 11.2176 147.79344)">Red: state-level levers. Input share = FY24A COGS / net sales (model). Brewer share: S15. Per capita: S01 (~2 l), S14 (~3 l).</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb21c20c7cb">
+   <rect x="7.2" y="7.49328" width="401.76" height="144.144"/>
+  </clipPath>
+ </defs>
+</svg>

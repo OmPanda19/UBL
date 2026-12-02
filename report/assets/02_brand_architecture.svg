@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="416.16pt" height="184.716pt" viewBox="0 0 416.16 184.716" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T14:31:49.831841</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 184.716 
+L 416.16 184.716 
+L 416.16 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 71.4816 52.776 
+L 344.6784 52.776 
+L 344.6784 20.268 
+L 71.4816 20.268 
+z
+" clip-path="url(#p1a6b733dd2)" style="fill: #0b2545; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 47.376 91.332 
+L 368.784 91.332 
+L 368.784 58.824 
+L 47.376 58.824 
+z
+" clip-path="url(#p1a6b733dd2)" style="fill: #1f4e8c; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 23.2704 129.888 
+L 392.8896 129.888 
+L 392.8896 97.38 
+L 23.2704 97.38 
+z
+" clip-path="url(#p1a6b733dd2)" style="fill: #4f7cb8; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 7.2 168.444 
+L 408.96 168.444 
+L 408.96 135.936 
+L 7.2 135.936 
+z
+" clip-path="url(#p1a6b733dd2)" style="fill: #9db7da; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="208.08" y="33.302" transform="rotate(-0 208.08 33.302)">INTERNATIONAL PREMIUM</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 6.6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="208.08" y="45.174" transform="rotate(-0 208.08 45.174)">Heineken Original  |  Heineken Silver  |  Amstel Bier  |  Heineken 0.0</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="208.08" y="71.858" transform="rotate(-0 208.08 71.858)">DOMESTIC PREMIUM</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="208.08" y="83.73" transform="rotate(-0 208.08 83.73)">Kingfisher Ultra  |  Ultra Max  |  Ultra Witbier</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="208.08" y="110.414" transform="rotate(-0 208.08 110.414)">MAINSTREAM</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #ffffff" x="208.08" y="122.286" transform="rotate(-0 208.08 122.286)">Kingfisher Strong  |  Kingfisher Premium  |  Queenfisher</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="208.08" y="148.97" transform="rotate(-0 208.08 148.97)">VALUE / REGIONAL</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="208.08" y="160.842" transform="rotate(-0 208.08 160.842)">Bullet Super Strong  |  London Pilsner  |  Kalyani Black Label  |  UB Export  |  Zingaro  |  Cannon 10000</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'IBM Plex Sans'; text-anchor: start; fill: #0b2545" x="7.2" y="14.22" transform="rotate(-0 7.2 14.22)">Brand architecture: one mainstream mega-brand, premium growth from Ultra and Heineken</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1a6b733dd2">
+   <rect x="7.2" y="11.196" width="401.76" height="166.32"/>
+  </clipPath>
+ </defs>
+</svg>

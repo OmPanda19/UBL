@@ -37,3 +37,16 @@ python audit_model.py ../model/UBL_Equity_Research_Model_Sep2024.xlsx # hard-cod
 ```
 
 `build/ubl_data.py` holds every reported figure used, with the annual-report page reference for each year. `build/src/` holds the price history and peer data pulls.
+
+## Equity research report (data as of 30-Sep-2024)
+
+| Deliverable | Location |
+|---|---|
+| A. Report (PDF, 20 pages) | [`report/UBL_Equity_Research_Sep2024.pdf`](report/UBL_Equity_Research_Sep2024.pdf) |
+| B. Editable report (DOCX) | [`report/UBL_Equity_Research_Sep2024.docx`](report/UBL_Equity_Research_Sep2024.docx) |
+| C. Charts (PNG, SVG, CSV of plotted data) | [`report/assets/`](report/assets/) |
+| D. Reconciliation to the model | [`report/UBL_Reconciliation_Report.md`](report/UBL_Reconciliation_Report.md), full log in [`report/UBL_Report_Model_Reconciliation.xlsx`](report/UBL_Report_Model_Reconciliation.xlsx) |
+| E. Source appendix | [`report/UBL_Source_Appendix.md`](report/UBL_Source_Appendix.md) |
+| Model used | [`model/United_Breweries_Limited_Model.xlsx`](model/United_Breweries_Limited_Model.xlsx) (issue #2, base case, 59/59 checks) |
+
+Rebuild: `cd report/build && python build.py` (needs openpyxl, matplotlib, reportlab, python-docx, Pillow).

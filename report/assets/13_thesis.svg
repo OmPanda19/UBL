@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="522.432pt" height="135.36pt" viewBox="0 0 522.432 135.36" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T14:31:53.823538</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 135.36 
+L 522.432 135.36 
+L 522.432 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.587321 125.7408 
+L 118.631547 125.7408 
+Q 124.622491 125.7408 124.622491 119.6928 
+L 124.622491 15.6672 
+Q 124.622491 9.6192 118.631547 9.6192 
+L 15.587321 9.6192 
+Q 9.596377 9.6192 9.596377 15.6672 
+L 9.596377 119.6928 
+Q 9.596377 125.7408 15.587321 125.7408 
+z
+" clip-path="url(#p10640cfaea)" style="fill: #dce6f2"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 9.596377 19.296 
+L 124.622491 19.296 
+L 124.622491 9.6192 
+L 9.596377 9.6192 
+z
+" clip-path="url(#p10640cfaea)" style="fill: #0b2545"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="67.109434" y="57.6448" transform="rotate(-0 67.109434 57.6448)">13.2%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="67.109434" y="86.6304" transform="rotate(-0 67.109434 86.6304)">EBITDA margin FY29E</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #595959" x="67.109434" y="112.9056" transform="rotate(-0 67.109434 112.9056)">from 8.6% in FY24A</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 144.991698 125.7408 
+L 248.035925 125.7408 
+Q 254.026868 125.7408 254.026868 119.6928 
+L 254.026868 15.6672 
+Q 254.026868 9.6192 248.035925 9.6192 
+L 144.991698 9.6192 
+Q 139.000755 9.6192 139.000755 15.6672 
+L 139.000755 119.6928 
+Q 139.000755 125.7408 144.991698 125.7408 
+z
+" clip-path="url(#p6b593c1c70)" style="fill: #dce6f2"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 139.000755 19.296 
+L 254.026868 19.296 
+L 254.026868 9.6192 
+L 139.000755 9.6192 
+z
+" clip-path="url(#p6b593c1c70)" style="fill: #0b2545"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="196.513811" y="57.6448" transform="rotate(-0 196.513811 57.6448)">9.4%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="196.513811" y="86.6304" transform="rotate(-0 196.513811 86.6304)">Growth the price implies after FY34E</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #595959" x="196.513811" y="112.9056" transform="rotate(-0 196.513811 112.9056)">vs WACC 10.3%</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path d="M 274.396075 125.7408 
+L 377.440302 125.7408 
+Q 383.431245 125.7408 383.431245 119.6928 
+L 383.431245 15.6672 
+Q 383.431245 9.6192 377.440302 9.6192 
+L 274.396075 9.6192 
+Q 268.405132 9.6192 268.405132 15.6672 
+L 268.405132 119.6928 
+Q 268.405132 125.7408 274.396075 125.7408 
+z
+" clip-path="url(#pce5629ba8c)" style="fill: #dce6f2"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 268.405132 19.296 
+L 383.431245 19.296 
+L 383.431245 9.6192 
+L 268.405132 9.6192 
+z
+" clip-path="url(#pce5629ba8c)" style="fill: #0b2545"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="325.918189" y="57.6448" transform="rotate(-0 325.918189 57.6448)">1.26x</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="325.918189" y="86.6304" transform="rotate(-0 325.918189 86.6304)">Excise per rupee of net sales</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #595959" x="325.918189" y="112.9056" transform="rotate(-0 325.918189 112.9056)">FY24A; state-set prices</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_8">
+    <path d="M 403.800453 125.7408 
+L 506.844679 125.7408 
+Q 512.835623 125.7408 512.835623 119.6928 
+L 512.835623 15.6672 
+Q 512.835623 9.6192 506.844679 9.6192 
+L 403.800453 9.6192 
+Q 397.809509 9.6192 397.809509 15.6672 
+L 397.809509 119.6928 
+Q 397.809509 125.7408 403.800453 125.7408 
+z
+" clip-path="url(#p8b1d04406d)" style="fill: #dce6f2"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 397.809509 19.296 
+L 512.835623 19.296 
+L 512.835623 9.6192 
+L 397.809509 9.6192 
+z
+" clip-path="url(#p8b1d04406d)" style="fill: #0b2545"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="455.322566" y="57.6448" transform="rotate(-0 455.322566 57.6448)">(₹398cr)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 7.2px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #0b2545" x="455.322566" y="86.6304" transform="rotate(-0 455.322566 86.6304)">Free cash flow FY23-24A</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6px; font-family: 'IBM Plex Sans'; text-anchor: middle; fill: #595959" x="455.322566" y="112.9056" transform="rotate(-0 455.322566 112.9056)">receivables +₹907cr</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p10640cfaea">
+   <rect x="7.2" y="7.2" width="119.818868" height="120.96"/>
+  </clipPath>
+  <clipPath id="p6b593c1c70">
+   <rect x="136.604377" y="7.2" width="119.818868" height="120.96"/>
+  </clipPath>
+  <clipPath id="pce5629ba8c">
+   <rect x="266.008755" y="7.2" width="119.818868" height="120.96"/>
+  </clipPath>
+  <clipPath id="p8b1d04406d">
+   <rect x="395.413132" y="7.2" width="119.818868" height="120.96"/>
+  </clipPath>
+ </defs>
+</svg>
